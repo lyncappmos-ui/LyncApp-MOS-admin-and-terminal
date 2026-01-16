@@ -1,0 +1,7 @@
+{
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "description": "LyncApp Mobility Operating System (MOS) - Admin Dashboard & Operator Terminal Suite.",
+  "name": "Generated"
+}
